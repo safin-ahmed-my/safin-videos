@@ -2,5 +2,6 @@
   "startio_app_id": "211404439",
   "guide": "https://www.youtube.com/watch?v=w1TcfeQj75k",
   "latest": 10,
-  "apk": ""
+  "apk": "",
+  "full_ad_gap_seconds": 120
 }
